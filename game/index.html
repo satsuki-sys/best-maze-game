@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanterndeep — a timed maze escape</title>
+<meta name="description" content="Carry your lantern through a crystal maze, gather the three sun-keys, chart the map as you go, and slip out of the Dawn Gate before the wisps dim your light.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lanterndeep maze game"></canvas>
+  <div id="touchpad" aria-hidden="true">
+    <button data-dir="up" class="pad pad-up" tabindex="-1">&#9650;</button>
+    <button data-dir="left" class="pad pad-left" tabindex="-1">&#9664;</button>
+    <button data-dir="down" class="pad pad-down" tabindex="-1">&#9660;</button>
+    <button data-dir="right" class="pad pad-right" tabindex="-1">&#9654;</button>
+  </div>
+  <p id="fallback">Lanterndeep needs JavaScript and a canvas. Move with WASD or the arrow keys, click a corridor to walk there, and find the Dawn Gate.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
